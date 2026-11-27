@@ -14,8 +14,13 @@ function trainLogistic(
     const n = X.length;
     const d = X[0].length + 1; // +1 for bias
     const w = new Array(d).fill(0);
+    const progressFn = numSteps * n > 10000 ? (globalThis as any).gravityDock?.progress : undefined;
+    const stride = Math.max(1, Math.floor(numSteps / 50));
 
     for (let step = 0; step < numSteps; step++) {
+        if (typeof progressFn === 'function' && (step % stride === 0 || step === numSteps - 1)) {
+            progressFn(step + 1, numSteps);
+        }
         const grad = new Array(d).fill(0);
         for (let i = 0; i < n; i++) {
             const z = w[0] + X[i].reduce((s, xi, j) => s + xi * w[j + 1], 0);

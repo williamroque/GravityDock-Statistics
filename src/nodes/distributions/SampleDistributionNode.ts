@@ -89,30 +89,39 @@ export class SampleDistributionNode extends BaseNode {
 
         const rng = mulberry32(seed);
         const values: number[] = [];
+        const progressFn = n > 2000 ? (globalThis as any).gravityDock?.progress : undefined;
+        const stride = Math.max(1, Math.floor(n / 50));
+        const tick = (i: number) => {
+            if (typeof progressFn === 'function' && (i % stride === 0 || i === n - 1)) {
+                progressFn(i + 1, n);
+            }
+        };
 
         if (dist === 'Normal') {
             const mean = isNaN(p1) ? 0 : p1;
             const std = Math.max(0, p2);
             for (let i = 0; i < n; i++) {
                 values.push(mean + boxMuller(rng() || 1e-10, rng() || 1e-10) * std);
+                tick(i);
             }
         }
         else if (dist === 'Uniform') {
             const lo = isNaN(p1) ? 0 : p1;
             const hi = p2;
             const range = hi - lo;
-            for (let i = 0; i < n; i++) values.push(lo + rng() * range);
+            for (let i = 0; i < n; i++) { values.push(lo + rng() * range); tick(i); }
         }
         else if (dist === 'Exponential') {
             const rate = Math.max(1e-10, isNaN(p1) ? 1 : p1);
             for (let i = 0; i < n; i++) {
                 values.push(-Math.log(rng() || 1e-10) / rate);
+                tick(i);
             }
         }
         else if (dist === 'Gamma') {
             const shape = Math.max(1e-10, isNaN(p1) ? 1 : p1);
             const scale = Math.max(1e-10, p2);
-            for (let i = 0; i < n; i++) values.push(sampleGamma(rng, shape, scale));
+            for (let i = 0; i < n; i++) { values.push(sampleGamma(rng, shape, scale)); tick(i); }
         }
         else if (dist === 'Binomial') {
             const trials = Math.max(1, Math.floor(isNaN(p1) ? 1 : p1));
@@ -121,6 +130,7 @@ export class SampleDistributionNode extends BaseNode {
                 let successes = 0;
                 for (let t = 0; t < trials; t++) if (rng() < prob) successes++;
                 values.push(successes);
+                tick(i);
             }
         }
         else if (dist === 'Poisson') {
@@ -130,6 +140,7 @@ export class SampleDistributionNode extends BaseNode {
                 let k = 0, p = 1;
                 do { k++; p *= rng(); } while (p > L && k < 10000);
                 values.push(k - 1);
+                tick(i);
             }
         }
 
