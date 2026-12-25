@@ -4,5 +4,8 @@
   "version": "1.0.1",
   "description": "Comprehensive statistical analysis, hypothesis testing, distributions, and modeling.",
   "main": "dist/index.js",
-  "permissions": []
+  "permissions": [],
+  "author": "Gravity Dock",
+  "license": "MIT",
+  "minAppVersion": "1.1.0"
 }
