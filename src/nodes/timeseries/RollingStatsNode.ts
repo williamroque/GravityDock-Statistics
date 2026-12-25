@@ -7,6 +7,7 @@ export class RollingStatsNode extends BaseNode {
     readonly category = TimeSeriesCategory;
     readonly typeId = 'stats:rolling';
     readonly displayName = 'Rolling Stats';
+    readonly description = 'Computes rolling mean, std dev, min, max, or exponential moving average columns over a sliding window.';
     readonly visible = true;
     
     readonly inputs = [

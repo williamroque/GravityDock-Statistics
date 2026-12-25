@@ -7,6 +7,7 @@ export class OutlierDetectionNode extends BaseNode {
     readonly category = TransformsCategory;
     readonly typeId = 'stats:outliers';
     readonly displayName = 'Outlier Detection';
+    readonly description = 'Detects outliers via Z-Score or IQR bounds and either flags, filters out, or clips outlier values in numeric columns.';
     readonly visible = true;
     
     readonly inputs = [

@@ -6,6 +6,7 @@ export class BoxCoxTransformNode extends BaseNode {
     readonly category = TransformsCategory;
     readonly typeId = 'stats:boxcox';
     readonly displayName = 'Box-Cox Transform';
+    readonly description = 'Applies a Box-Cox power transformation (or natural log when lambda is 0) to positive values in numeric columns.';
     readonly visible = true;
     
     readonly inputs = [

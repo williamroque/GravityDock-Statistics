@@ -7,6 +7,7 @@ export class PredictNode extends BaseNode {
     readonly category = ModelingCategory;
     readonly typeId = 'stats:predict';
     readonly displayName = 'Predict (Evaluate Model)';
+    readonly description = 'Evaluates a trained linear, polynomial, or logistic regression model on a dataframe and appends predictions to it.';
     readonly visible = true;
     
     readonly inputs = [

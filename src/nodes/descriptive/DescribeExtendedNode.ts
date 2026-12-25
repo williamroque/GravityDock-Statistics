@@ -8,6 +8,7 @@ export class DescribeExtendedNode extends BaseNode {
     readonly category = DescriptiveCategory;
     readonly typeId = 'stats:describe';
     readonly displayName = 'Describe (Extended)';
+    readonly description = 'Computes count, mean, std dev, variance, min/max, standard error, confidence intervals, and percentiles per numeric column.';
     readonly visible = true;
     
     readonly inputs = [

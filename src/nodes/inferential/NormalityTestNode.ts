@@ -21,6 +21,7 @@ export class NormalityTestNode extends BaseNode {
     readonly category = InferentialCategory;
     readonly typeId = 'stats:normality';
     readonly displayName = 'Normality Test';
+    readonly description = 'Tests a numeric column for normality using Jarque-Bera or Kolmogorov-Smirnov and outputs the summary, statistic, and p-value.';
     readonly visible = true;
 
     readonly inputs = [

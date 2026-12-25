@@ -7,6 +7,7 @@ export class NormalizeNode extends BaseNode {
     readonly category = TransformsCategory;
     readonly typeId = 'stats:normalize';
     readonly displayName = 'Normalize / Scale';
+    readonly description = 'Scales numeric dataframe columns using Z-Score standardization, Min-Max scaling, or Robust median/IQR scaling.';
     readonly visible = true;
     
     readonly inputs = [

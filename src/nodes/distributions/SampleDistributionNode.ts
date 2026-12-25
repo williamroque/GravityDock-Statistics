@@ -47,6 +47,7 @@ export class SampleDistributionNode extends BaseNode {
     readonly category = DistributionsCategory;
     readonly typeId = 'stats:sample_dist';
     readonly displayName = 'Sample Distribution';
+    readonly description = 'Generates seeded random samples from Normal, Uniform, Exponential, Gamma, Binomial, or Poisson distributions into a dataframe.';
     readonly visible = true;
 
     readonly inputs = [];

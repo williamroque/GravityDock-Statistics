@@ -7,6 +7,7 @@ export class QuantilesNode extends BaseNode {
     readonly category = DescriptiveCategory;
     readonly typeId = 'stats:quantiles';
     readonly displayName = 'Quantiles';
+    readonly description = 'Computes a specified quantile value (0 to 1) for selected numeric columns in a dataframe.';
     readonly visible = true;
     
     readonly inputs = [

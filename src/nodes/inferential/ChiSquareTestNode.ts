@@ -7,6 +7,7 @@ export class ChiSquareTestNode extends BaseNode {
     readonly category = InferentialCategory;
     readonly typeId = 'stats:chisquare';
     readonly displayName = 'Chi-Square Test';
+    readonly description = 'Runs a chi-square test of independence on two categorical dataframe columns and outputs the summary, Chi2 statistic, and p-value.';
     readonly visible = true;
     
     readonly inputs = [

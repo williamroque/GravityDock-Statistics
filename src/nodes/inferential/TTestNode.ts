@@ -8,6 +8,7 @@ export class TTestNode extends BaseNode {
     readonly category = InferentialCategory;
     readonly typeId = 'stats:ttest';
     readonly displayName = 'T-Test';
+    readonly description = 'Runs a 1-sample, independent (Welch), or paired t-test and outputs the summary table, t-statistic, and p-value.';
     readonly visible = true;
     
     readonly inputs = [

@@ -7,6 +7,7 @@ export class AutocorrelationNode extends BaseNode {
     readonly category = TimeSeriesCategory;
     readonly typeId = 'stats:acf';
     readonly displayName = 'Autocorrelation (ACF)';
+    readonly description = 'Computes sample autocorrelation coefficients for lags 0 through maxLags on a numeric dataframe column.';
     readonly visible = true;
     
     readonly inputs = [

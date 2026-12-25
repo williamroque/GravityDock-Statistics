@@ -36,6 +36,7 @@ export class NonParametricTestNode extends BaseNode {
     readonly category = InferentialCategory;
     readonly typeId = 'stats:nonparametric';
     readonly displayName = 'Non-Parametric Test';
+    readonly description = 'Runs Mann-Whitney U, Wilcoxon Signed-Rank, or Kruskal-Wallis tests and outputs the summary table, test statistic, and p-value.';
     readonly visible = true;
 
     readonly inputs = [

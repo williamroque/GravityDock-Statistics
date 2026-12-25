@@ -6,6 +6,7 @@ export class CrossTabNode extends BaseNode {
     readonly category = DescriptiveCategory;
     readonly typeId = 'stats:crosstab';
     readonly displayName = 'Cross-Tabulation';
+    readonly description = 'Builds a contingency table from two dataframe columns with optional normalization by row, column, or grand total.';
     readonly visible = true;
     
     readonly inputs = [

@@ -7,6 +7,7 @@ export class PolynomialFitNode extends BaseNode {
     readonly category = ModelingCategory;
     readonly typeId = 'stats:polynomial_fit';
     readonly displayName = 'Polynomial Fit';
+    readonly description = 'Fits a polynomial regression of a chosen degree to one feature and outputs coefficients, fitted values, R-squared, and the model.';
     readonly visible = true;
     
     readonly inputs = [

@@ -7,6 +7,7 @@ export class FitDistributionNode extends BaseNode {
     readonly category = DistributionsCategory;
     readonly typeId = 'stats:fit_dist';
     readonly displayName = 'Fit Distribution';
+    readonly description = 'Fits a Normal, Poisson, Exponential, or Gamma distribution to a numeric column and outputs parameters and a fitted PDF curve.';
     readonly visible = true;
     
     readonly inputs = [

@@ -65,6 +65,7 @@ export class ProbabilityCalculatorNode extends BaseNode {
     readonly category = DistributionsCategory;
     readonly typeId = 'stats:prob_calc';
     readonly displayName = 'Probability Calculator';
+    readonly description = 'Evaluates PDF/PMF, CDF, or quantile values for common probability distributions on a scalar or dataframe column.';
     readonly visible = true;
 
     readonly inputs = [

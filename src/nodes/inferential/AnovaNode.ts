@@ -7,6 +7,7 @@ export class AnovaNode extends BaseNode {
     readonly category = InferentialCategory;
     readonly typeId = 'stats:anova';
     readonly displayName = 'ANOVA';
+    readonly description = 'Runs a one-way ANOVA test across factor groups and outputs a summary table, F-statistic, and p-value.';
     readonly visible = true;
     
     readonly inputs = [

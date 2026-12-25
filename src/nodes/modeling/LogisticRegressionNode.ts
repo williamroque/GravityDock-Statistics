@@ -47,6 +47,7 @@ export class LogisticRegressionNode extends BaseNode {
     readonly category = ModelingCategory;
     readonly typeId = 'stats:logistic_regression';
     readonly displayName = 'Logistic Regression';
+    readonly description = 'Trains a binary logistic regression classifier with L2 regularization and outputs metrics, coefficients, predictions, accuracy, and model.';
     readonly visible = true;
 
     readonly inputs = [

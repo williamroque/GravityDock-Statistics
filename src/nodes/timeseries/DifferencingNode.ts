@@ -6,6 +6,7 @@ export class DifferencingNode extends BaseNode {
     readonly category = TimeSeriesCategory;
     readonly typeId = 'stats:differencing';
     readonly displayName = 'Differencing';
+    readonly description = 'Appends lagged difference or percent-change columns for selected numeric dataframe columns.';
     readonly visible = true;
     
     readonly inputs = [

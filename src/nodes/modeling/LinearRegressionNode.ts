@@ -7,6 +7,7 @@ export class LinearRegressionNode extends BaseNode {
     readonly category = ModelingCategory;
     readonly typeId = 'stats:linear_regression';
     readonly displayName = 'Linear Regression (OLS)';
+    readonly description = 'Fits an ordinary least squares linear regression model and outputs coefficients, fitted values, residuals, R-squared, and the model.';
     readonly visible = true;
     
     readonly inputs = [

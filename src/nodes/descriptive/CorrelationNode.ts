@@ -8,6 +8,7 @@ export class CorrelationNode extends BaseNode {
     readonly category = DescriptiveCategory;
     readonly typeId = 'stats:correlation';
     readonly displayName = 'Correlation Matrix';
+    readonly description = 'Computes pairwise Pearson or Spearman correlations across numeric dataframe columns as both matrix and tidy tables.';
     readonly visible = true;
     
     readonly inputs = [
